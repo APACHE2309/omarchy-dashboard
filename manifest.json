@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "com.renatojelencic.dashboard",
+  "name": "Dashboard Widget",
+  "version": "1.0.0",
+  "author": "Renato Jelencic",
+  "license": "MIT",
+  "description": "A desktop dashboard panel for Omarchy with clock, calendar, holidays, weather, sun/moon and system stats.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Dashboard",
+    "description": "Clock, calendar, weather and system dashboard panel",
+    "category": "Info",
+    "allowMultiple": false
+  }
+}
